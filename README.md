@@ -68,6 +68,7 @@ app/lexicon.js          le sens de chaque mot, pour la carte du mot
 app/letters.js          les sons, pour l'onglet Sons
 app/tones.js            le tableau de l'accent, les paires d'accent et de sons
 app/drills.js           les phrases nouvelles pour Écouter
+app/texts.js            short texts to read, with questions (Letters › Read)
 app/etymology.js        d'où viennent les mots, et les familles
 app/songs.js            les chansons
 app/app.js              le moteur (du cours de thaï), en français

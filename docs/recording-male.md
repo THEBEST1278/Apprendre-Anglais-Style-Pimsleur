@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 938 recorded so far.
+For a man: these are the forms a man says. 0 of 954 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1128,3 +1128,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `df06b147f7` | walk | wok | name of l (letter) |  |
 | `5382bf21e9` | Let's talk and walk. | lèts tok annd wok. | example for l: Parlons et marchons. |  |
 | `2d1f7e5220` | In one hour. | inn weunn AOU-eur. | example for h: Dans une heure. |  |
+
+## Short texts
+
+| File name | English | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `cf9b77061f` | Open | OW-peunn | Des panneaux en ville: Ouvert |  |
+| `57130ea5e8` | Closed today | klowzd teu-DÉI | Des panneaux en ville: Fermé aujourd'hui |  |
+| `f83b6fe3ae` | Exit | ÈG-zit | Des panneaux en ville: Sortie |  |
+| `69358ee70a` | Bathroom | BA-throûmm | Des panneaux en ville: Toilettes |  |
+| `2f6c536bc2` | Pharmacy | FÂR-meu-si | Des panneaux en ville: Pharmacie |  |
+| `9c8df17798` | Hi! Sorry, I'm late. | haï! SÂ-ri, aïmm léit. | Un ami en retard: Salut ! Désolé, je suis en retard. |  |
+| `360a2e003a` | It's raining a lot. | its RÉI-ning eu lât. | Un ami en retard: Il pleut beaucoup. |  |
+| `fd60fea6c4` | I'm on the bus. | aïmm ânn dheu beuss. | Un ami en retard: Je suis dans le bus. |  |
+| `ed308b65b6` | I'll be at the cafe in ten minutes. | aïl bii at dheu keu-FÉI inn tènn MI-neuts. | Un ami en retard: Je serai au café dans dix minutes. |  |
+| `2d4411f0fc` | I'm very hungry! See you soon! | aïmm VÈ-ri HEUNN-gri! sii yoû soûnn! | Un ami en retard: J'ai très faim ! À bientôt ! |  |
+| `cd26944f98` | One day, Emma went to the market. | weunn déi, È-meu wènnt toû dheu MÂR-keut. | Le portefeuille perdu: Un jour, Emma est allée au marché. |  |
+| `ae950e2b22` | Suddenly she said, "Where is my wallet?" | SEU-deunn-li chii sèd, "wèr iz maï WO-leut?" | Le portefeuille perdu: Soudain, elle a dit : « Où est mon portefeuille ? » |  |
+| `3866de8d65` | She was very worried. | chii wâz VÈ-ri WEUR-id. | Le portefeuille perdu: Elle était très inquiète. |  |
+| `cf8e0d6026` | A man said, "Is this your wallet?" | eu mann sèd, "iz dhiss yor WO-leut?" | Le portefeuille perdu: Un homme a dit : « C'est votre portefeuille ? » |  |
+| `c1939a0d1e` | "Yes! Thank you!" said Emma. | "yèss! thannk yoû!" sèd È-meu. | Le portefeuille perdu: « Oui ! Merci ! » a dit Emma. |  |
+| `169c85de2f` | In the end, she was happy. "Thank God!" | inn dheu ènnd, chii wâz HA-pi. "thannk gâd!" | Le portefeuille perdu: À la fin, elle était contente. « Dieu merci ! » |  |

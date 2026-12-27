@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Apprendre l'anglais à l'oreille</title>
   <meta name="description" content="Cours d'anglais gratuit, à l'oreille : écoute, retrouve la phrase à voix haute, entraîne ton oreille à l'accent et aux sons difficiles, et révise avec la répétition espacée.">
-  <link rel="stylesheet" href="app/style.css?v=4">
+  <link rel="stylesheet" href="app/style.css?v=5">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#3347d6">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -222,6 +222,11 @@
         <button id="startRead" class="primary start">▶&nbsp; Commencer</button>
         <p id="readEstimate" class="muted small center"></p>
         <p class="muted small">Tu vois une phrase que tu as déjà apprise à l'oreille, écrite en anglais, sans le guide de prononciation. Lis-la à voix haute, puis choisis ce qu'elle veut dire : l'appli vérifie ta réponse, joue la phrase et l'éclaire mot par mot. Les phrases les plus courtes d'abord. Ce que tu lis bien revient dans quelques jours, puis dans des semaines ; ce que tu rates revient demain.</p>
+        <div id="textsBox" class="card" hidden>
+          <h2 class="card-title">Textes courts</h2>
+          <p class="small">Des panneaux, des messages et une histoire avec les mots du cours. Lis-en un, puis réponds à trois questions ; à la fin, tu le vois avec son sens et tu peux tout écouter.</p>
+          <div id="textList"></div>
+        </div>
       </div>
       <div class="pane" data-pane="progress" role="tabpanel" hidden>
         <div class="card">
@@ -497,20 +502,21 @@
     <div id="wordCardBody"></div>
   </div>
 
-  <script src="app/pron.js?v=4"></script>
-  <script src="app/lang.js?v=4"></script>
-  <script src="app/course.js?v=4"></script>
-  <script src="app/dialogues.js?v=4"></script>
-  <script src="app/songs.js?v=4"></script>
-  <script src="app/letters.js?v=4"></script>
-  <script src="app/audio-manifest.js?v=4"></script>
-  <script src="app/audio-timing.js?v=4"></script>
-  <script src="app/audio-fixed.js?v=4"></script>
-  <script src="app/native-audio.js?v=4"></script>
-  <script src="app/etymology.js?v=4"></script>
-  <script src="app/lexicon.js?v=4"></script>
-  <script src="app/tones.js?v=4"></script>
-  <script src="app/drills.js?v=4"></script>
-  <script src="app/app.js?v=4"></script>
+  <script src="app/pron.js?v=5"></script>
+  <script src="app/lang.js?v=5"></script>
+  <script src="app/course.js?v=5"></script>
+  <script src="app/dialogues.js?v=5"></script>
+  <script src="app/songs.js?v=5"></script>
+  <script src="app/letters.js?v=5"></script>
+  <script src="app/audio-manifest.js?v=5"></script>
+  <script src="app/audio-timing.js?v=5"></script>
+  <script src="app/audio-fixed.js?v=5"></script>
+  <script src="app/native-audio.js?v=5"></script>
+  <script src="app/etymology.js?v=5"></script>
+  <script src="app/lexicon.js?v=5"></script>
+  <script src="app/tones.js?v=5"></script>
+  <script src="app/drills.js?v=5"></script>
+  <script src="app/texts.js?v=5"></script>
+  <script src="app/app.js?v=5"></script>
 </body>
 </html>

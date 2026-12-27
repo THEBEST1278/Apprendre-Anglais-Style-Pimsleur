@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 938 recorded so far.
+For a woman: these are the forms a woman says. 0 of 970 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1128,3 +1128,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `df06b147f7` | walk | wok | name of l (letter) |  |
 | `5382bf21e9` | Let's talk and walk. | lèts tok annd wok. | example for l: Parlons et marchons. |  |
 | `2d1f7e5220` | In one hour. | inn weunn AOU-eur. | example for h: Dans une heure. |  |
+
+## Short texts
+
+| File name | English | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `cf9b77061f` | Open | OW-peunn | Des panneaux en ville: Ouvert |  |
+| `57130ea5e8` | Closed today | klowzd teu-DÉI | Des panneaux en ville: Fermé aujourd'hui |  |
+| `f83b6fe3ae` | Exit | ÈG-zit | Des panneaux en ville: Sortie |  |
+| `69358ee70a` | Bathroom | BA-throûmm | Des panneaux en ville: Toilettes |  |
+| `2f6c536bc2` | Pharmacy | FÂR-meu-si | Des panneaux en ville: Pharmacie |  |
+| `920cbcc311` | Hello! My name is Sarah. | heu-LOW! maï néimm iz SÈ-reu. | Sarah se présente: Bonjour ! Je m'appelle Sarah. |  |
+| `dfe116624c` | I live in Boston. | aï liv inn BÂSS-teunn. | Sarah se présente: J'habite à Boston. |  |
+| `ce8f79bd96` | I'm thirty, and I'm a teacher. | aïmm THEUR-ti, annd aïmm eu TII-tcheur. | Sarah se présente: J'ai trente ans et je suis professeure. |  |
+| `fae5cebce7` | I'm married, and I have two children. | aïmm MÈ-rid, annd aï hav toû TCHIL-dreunn. | Sarah se présente: Je suis mariée et j'ai deux enfants. |  |
+| `bb78a2c15e` | Please go to the market. | pliiz gow toû dheu MÂR-keut. | La liste de courses: S'il te plaît, va au marché. |  |
+| `b409b83574` | We need bread, milk, and eggs. | wii niid brèd, milk, annd ègz. | La liste de courses: Il nous faut du pain, du lait et des œufs. |  |
+| `e493147cb5` | And a kilo of tomatoes. | annd eu KI-low euv teu-MÉI-towz. | La liste de courses: Et un kilo de tomates. |  |
+| `0dd898244f` | Don't buy fish. It's too expensive. | downt baï fich. its toû ik-SPÈNN-siv. | La liste de courses: N'achète pas de poisson : c'est trop cher. |  |
+| `215fa7b6c9` | Thank you! See you tonight. | thannk yoû! sii yoû teu-NAÏT. | La liste de courses: Merci ! À ce soir. |  |
+| `796d1a69b6` | Hi! I'm in Chicago now. | haï! aïmm inn cheu-KÂ-gow naou. | Un message de Chicago: Salut ! Je suis à Chicago maintenant. |  |
+| `2b59803014` | It's my first time here, and it's very beautiful. | its maï feurst taïmm hiir, annd its VÈ-ri BYOÛ-teu-feul. | Un message de Chicago: C'est ma première fois ici, et c'est très beau. |  |
+| `1e270ea50e` | Yesterday I went to the museum. | YÈSS-teur-déi aï wènnt toû dheu myou-ZII-eumm. | Un message de Chicago: Hier, je suis allée au musée. |  |
+| `1dc4a58034` | The food is very good, and it's cheap. | dheu foûd iz VÈ-ri goud, annd its tchiip. | Un message de Chicago: La nourriture est très bonne, et c'est bon marché. |  |
+| `61bbcd8311` | It's going to rain tomorrow, so I'm staying at the hotel. | its GOW-ing toû réinn teu-MÂ-row, sow aïmm STÉI-ing at dheu how-TÈL. | Un message de Chicago: Demain il va pleuvoir, alors je reste à l'hôtel. |  |
+| `bf013fb330` | I miss you! | aï miss yoû! | Un message de Chicago: Tu me manques ! |  |
+| `114cd806fc` | Hello, my dear! How are you today? | heu-LOW, maï dir! haou âr yoû teu-DÉI? | Un message de Mamie: Bonjour, mon trésor ! Comment vas-tu aujourd'hui ? |  |
+| `448cca345d` | Your mom says you have a fever. | yor mâmm sèz yoû hav eu FII-veur. | Un message de Mamie: Ta maman dit que tu as de la fièvre. |  |
+| `5513ec925e` | Drink tea and sleep a lot. | drinnk tii annd sliip eu lât. | Un message de Mamie: Bois du thé et dors beaucoup. |  |
+| `fd0cf40fff` | Don't go to work tomorrow. | downt gow toû weurk teu-MÂ-row. | Un message de Mamie: Ne va pas au travail demain. |  |
+| `2147a25d3c` | I'm praying for you. | aïmm PRÉI-ing for yoû. | Un message de Mamie: Je prie pour toi. |  |
+| `54e7ea736a` | Get well soon. God bless you! | guèt wèl soûnn. gâd blèss yoû! | Un message de Mamie: Guéris vite. Que Dieu te bénisse ! |  |
+| `cd26944f98` | One day, Emma went to the market. | weunn déi, È-meu wènnt toû dheu MÂR-keut. | Le portefeuille perdu: Un jour, Emma est allée au marché. |  |
+| `ae950e2b22` | Suddenly she said, "Where is my wallet?" | SEU-deunn-li chii sèd, "wèr iz maï WO-leut?" | Le portefeuille perdu: Soudain, elle a dit : « Où est mon portefeuille ? » |  |
+| `3866de8d65` | She was very worried. | chii wâz VÈ-ri WEUR-id. | Le portefeuille perdu: Elle était très inquiète. |  |
+| `cf8e0d6026` | A man said, "Is this your wallet?" | eu mann sèd, "iz dhiss yor WO-leut?" | Le portefeuille perdu: Un homme a dit : « C'est votre portefeuille ? » |  |
+| `c1939a0d1e` | "Yes! Thank you!" said Emma. | "yèss! thannk yoû!" sèd È-meu. | Le portefeuille perdu: « Oui ! Merci ! » a dit Emma. |  |
+| `169c85de2f` | In the end, she was happy. "Thank God!" | inn dheu ènnd, chii wâz HA-pi. "thannk gâd!" | Le portefeuille perdu: À la fin, elle était contente. « Dieu merci ! » |  |
