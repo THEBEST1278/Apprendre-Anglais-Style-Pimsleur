@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Apprendre l'anglais à l'oreille</title>
   <meta name="description" content="Cours d'anglais gratuit, à l'oreille : écoute, retrouve la phrase à voix haute, entraîne ton oreille à l'accent et aux sons difficiles, et révise avec la répétition espacée.">
-  <link rel="stylesheet" href="app/style.css?v=3">
+  <link rel="stylesheet" href="app/style.css?v=4">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#3347d6">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -78,6 +78,7 @@
           <button id="startNew">Nouveaux mots seuls</button>
         </div>
         <p id="estimate" class="muted small center"></p>
+        <p id="forecast" class="muted small center"></p>
         <div id="today" class="card today">
           <div class="today-head">
             <h2 class="card-title">Aujourd'hui</h2>
@@ -168,6 +169,7 @@
           <button id="startLettersNew">Nouveaux sons seuls</button>
         </div>
         <p id="lettersEstimate" class="muted small center"></p>
+        <p id="lettersForecast" class="muted small center"></p>
         <p class="muted small">L'anglais a les mêmes lettres que le français, mais il ne se dit pas comme il s'écrit, et il a des sons que le français n'a pas. Cet onglet les enseigne dans l'ordre : d'abord les voyelles longues et courtes (<span lang="en">sheep</span> et <span lang="en">ship</span>), puis les voyelles qui glissent (<span lang="en">day</span>, <span lang="en">go</span>), les consonnes nouvelles (le <span lang="en">th</span>, le <span lang="en">h</span> qui se prononce, le <span lang="en">r</span>), le début et la fin des mots, et les lettres muettes. Chaque son s'affiche en grand pendant que tu l'entends dans un mot clé. Deux cartes par son : <i>Comment ça se dit ?</i> pour lire, <i>Quelles lettres font ce son ?</i> pour écrire. Active <b>Auto</b> pour écouter mains libres. <b>Accent</b> enseigne la syllabe forte de chaque mot. <b>Lire</b> te donne des phrases que tu connais déjà à l'oreille, écrites, à lire à voix haute.</p>
 
         <h2 class="card-title section-title">Tous les sons</h2>
@@ -256,6 +258,24 @@
         <p class="small">Des phrases que tu n'as jamais entendues, faites de mots que tu connais déjà. Écoute et choisis ce qu'elles veulent dire. Elles ne sont pas dans les leçons : il faut donc les comprendre, pas s'en souvenir.</p>
         <p id="sentenceStats" class="muted small"></p>
         <button id="startSentences" class="primary wide-btn">▶&nbsp; Commencer · 10 phrases</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Construis la phrase</h2>
+        <p class="small">Tu vois le sens. Dis la phrase à voix haute, puis mets les mots dans l'ordre ; il y en a deux en trop. Touche un mot pour l'entendre.</p>
+        <p id="sentenceBuildStats" class="muted small"></p>
+        <button id="startSentenceBuild" class="primary wide-btn">▶&nbsp; Commencer · 8 phrases</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Complète la phrase</h2>
+        <p class="small">Une phrase où il manque un mot, et son sens. Choisis le mot qui convient.</p>
+        <p id="clozeStats" class="muted small"></p>
+        <button id="startCloze" class="primary wide-btn">▶&nbsp; Commencer · 10 phrases</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Écris ce que tu entends</h2>
+        <p class="small">Dictée. Une phrase est dite sans rien à l'écran. Reconstitue-la mot par mot ; touche le cercle pour la réécouter autant de fois que tu veux.</p>
+        <p id="dictationStats" class="muted small"></p>
+        <button id="startDictation" class="primary wide-btn">▶&nbsp; Commencer · 8 phrases</button>
       </div>
     </section>
     <section id="more" class="view" hidden>
@@ -355,7 +375,7 @@
           <h2 class="card-title">Comment ça marche</h2>
           <p class="small"><b>Mots</b>, ce sont des cartes audio avec répétition espacée. Chaque phrase a deux cartes : <i>Qu'est-ce que ça veut dire ?</i> entraîne l'oreille, <i>Comment dit-on… ?</i> entraîne la bouche. Chaque carte revient juste avant que tu l'oublies. Note-la Encore, Bien ou Facile ; <b>Auto</b> cache les boutons, marque tout Bien et continue. <b>Je sais déjà</b> saute une phrase pendant une semaine. <b>Apprendre</b> à côté d'une unité de la liste la commence maintenant (et le Commencer de chaque jour continue avec elle) ; <b>Refaire</b> repasse une unité terminée pour s'exercer, sans changer quand ses mots reviennent.</p>
           <p class="small"><b>Sons</b> enseigne les sons de l'anglais et comment ils s'écrivent. <b>Sons › Accent</b> enseigne la syllabe forte, les mots qui ne changent que par elle, et ce qui ne se dit pas comme il s'écrit. <b>Sons › Cartes</b>, ce sont des cartes rapides des sons. <b>Sons › Lire</b> te donne des phrases que tu connais déjà à l'oreille, écrites, à lire à voix haute.</p>
-          <p class="small"><b>Écouter</b>, c'est de la pratique que l'appli corrige pour toi. <i>Entends l'accent</i> entraîne l'oreille à la syllabe forte. <i>Sons difficiles</i> joue l'un de deux mots qui changent par un seul son : <span lang="en">sheep</span> ou <span lang="en">ship</span>, <span lang="en">hair</span> ou <span lang="en">air</span>. <i>Phrases nouvelles</i> joue une phrase que tu n'as jamais entendue, faite de mots que tu connais, et te demande ce qu'elle veut dire.</p>
+          <p class="small"><b>Écouter</b>, c'est de la pratique que l'appli corrige pour toi. <i>Entends l'accent</i> entraîne l'oreille à la syllabe forte. <i>Sons difficiles</i> joue l'un de deux mots qui changent par un seul son : <span lang="en">sheep</span> ou <span lang="en">ship</span>, <span lang="en">hair</span> ou <span lang="en">air</span>. <i>Phrases nouvelles</i> joue une phrase que tu n'as jamais entendue, faite de mots que tu connais, et te demande ce qu'elle veut dire. Les mêmes phrases reviennent dans trois autres exercices : dans <i>Construis la phrase</i>, tu vois le sens et tu mets les mots dans l'ordre ; dans <i>Complète la phrase</i>, tu choisis le mot qui manque ; et <i>Écris ce que tu entends</i> est une dictée.</p>
           <p class="small"><b>Mots › Familles</b> enseigne des familles de mots : <span lang="en">help</span>, <span lang="en">helpful</span>, <span lang="en">helpless</span> ; et les mots en -tion, presque les mêmes qu'en français.</p>
           <p class="small"><b>Chansons</b> enseigne une chanson phrase par phrase, à l'oreille. Ses mots clés entrent aussi dans Mots.</p>
           <p class="small"><b>Parler</b>, c'est une leçon de style Pimsleur pour chaque unité, de 20 à 30 minutes, sans boutons :</p>
@@ -378,7 +398,7 @@
           </ul>
           <h3 class="card-title" style="margin-top:12px">Les voix</h3>
           <p class="small">Les voix sont les voix de synthèse de Microsoft en anglais américain, Andrew (ici David) et Ava (Sarah). Elles sont claires et naturelles, mais ce ne sont pas des personnes. Les enregistrements d'un locuteur natif les remplacent phrase par phrase à mesure qu'ils arrivent : active <b>Utiliser les enregistrements d'un locuteur natif</b> dans Réglages. Le narrateur parle avec la voix française de ton appareil.</p>
-          <p class="muted small">Touches : <kbd>1</kbd> Encore · <kbd>2</kbd> Bien · <kbd>3</kbd> Facile · <kbd>N</kbd> suivant · <kbd>K</kbd> je sais déjà · <kbd>A</kbd> auto · <kbd>V</kbd> voix · <kbd>R</kbd> répéter · <kbd>Espace</kbd> pause · <kbd>Échap</kbd> terminer</p>
+          <p class="muted small">Touches : <kbd>1</kbd> Encore · <kbd>2</kbd> Bien · <kbd>3</kbd> Facile · <kbd>N</kbd> suivant · <kbd>K</kbd> je sais déjà · <kbd>A</kbd> auto · <kbd>V</kbd> voix · <kbd>R</kbd> répéter · <kbd>⇧R</kbd> lentement · <kbd>Espace</kbd> pause · <kbd>Échap</kbd> terminer</p>
         </div>
         <p class="center small muted"><span id="appVersion"></span> · <button id="checkUpdate" class="link">Chercher les mises à jour</button> <span id="updateStatus"></span></p>
       </div>
@@ -414,7 +434,9 @@
         <p class="links">
           <button id="knowLink" class="link">Je sais déjà</button>
           <button id="replay" class="link">Répéter</button>
+          <button id="replaySlow" class="link" aria-label="Répéter lentement">🐢 Lent</button>
           <button id="nextLink" class="link">Suivant ▸</button>
+          <button id="pauseLink" class="link phone-only">⏸ Pause</button>
         </p>
         <p id="count" class="muted small center"></p>
       </div>
@@ -475,20 +497,20 @@
     <div id="wordCardBody"></div>
   </div>
 
-  <script src="app/pron.js?v=3"></script>
-  <script src="app/lang.js?v=3"></script>
-  <script src="app/course.js?v=3"></script>
-  <script src="app/dialogues.js?v=3"></script>
-  <script src="app/songs.js?v=3"></script>
-  <script src="app/letters.js?v=3"></script>
-  <script src="app/audio-manifest.js?v=3"></script>
-  <script src="app/audio-timing.js?v=3"></script>
-  <script src="app/audio-fixed.js?v=3"></script>
-  <script src="app/native-audio.js?v=3"></script>
-  <script src="app/etymology.js?v=3"></script>
-  <script src="app/lexicon.js?v=3"></script>
-  <script src="app/tones.js?v=3"></script>
-  <script src="app/drills.js?v=3"></script>
-  <script src="app/app.js?v=3"></script>
+  <script src="app/pron.js?v=4"></script>
+  <script src="app/lang.js?v=4"></script>
+  <script src="app/course.js?v=4"></script>
+  <script src="app/dialogues.js?v=4"></script>
+  <script src="app/songs.js?v=4"></script>
+  <script src="app/letters.js?v=4"></script>
+  <script src="app/audio-manifest.js?v=4"></script>
+  <script src="app/audio-timing.js?v=4"></script>
+  <script src="app/audio-fixed.js?v=4"></script>
+  <script src="app/native-audio.js?v=4"></script>
+  <script src="app/etymology.js?v=4"></script>
+  <script src="app/lexicon.js?v=4"></script>
+  <script src="app/tones.js?v=4"></script>
+  <script src="app/drills.js?v=4"></script>
+  <script src="app/app.js?v=4"></script>
 </body>
 </html>
